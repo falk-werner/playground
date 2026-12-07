@@ -13,7 +13,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-      - name: curl-download
+      - name: Install Dependencies
+        run: |
+          sudo apt update
+          sudo apt install libgtest-dev libgmock-dev \
+            libcurl4-openssl-dev libatomic-ops-dev \
+            libpng-dev \
+            libssl-dev \
+            libglib2.0-dev libglib2.0-dev-bin dbus \
+            ncurses-dev \
+            libarchive-dev
+      - name: curl-download 
         run: |
           cd curl-download
           cmake -B build
