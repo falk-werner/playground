@@ -9,6 +9,8 @@ RUN apt update \
         curl \
         ca-certificates \
         git \
+        openssh-client \
+        gnupg2 \
         libgtest-dev libgmock-dev \
         libcurl4-openssl-dev libatomic-ops-dev \
         libpng-dev \
